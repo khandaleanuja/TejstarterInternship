@@ -1,0 +1,465 @@
+1. Introduction to HTML
+HTML (HyperText Markup Language) is the standard markup language used to create web pages.
+- HyperText: Text that contains links to other pages.
+- Markup: Uses tags to structure content.
+- Language: Defines the structure of a webpage.
+Uses of HTML:
+1. Create website structure.
+2. Add headings and paragraphs.
+3. Insert images, videos and audio.
+4. Create hyperlinks.
+5. Create forms and tables.
+6. Structure website content.
+Important: HTML is a markup language, not a programming language.
+
+
+2. Basic HTML Structure
+Every HTML document follows a basic structure.
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+<body>
+
+    <h1>Welcome to HTML</h1>
+    <p>This is my first webpage.</p>
+
+</body>
+</html>
+
+
+Explanation:
+Tag	                Purpose
+<!DOCTYPE html>	        Defines HTML5 document
+<html>	                Root element
+<head>	                Contains page information
+<title>	                Sets browser tab title
+<body>	                Contains visible webpage content
+
+
+3. HTML Tags and Elements
+HTML Tag: A keyword enclosed in angle brackets.
+
+Example: <p>
+
+HTML Element: Opening tag + content + closing tag.
+<p>This is a paragraph.</p>
+
+
+Types of HTML Tags:
+
+1. Paired Tags
+
+Contain opening and closing tags.
+<h1>Hello</h1>
+<p>Welcome to HTML</p>
+<div>Content</div>
+
+
+2. Unpaired / Void Tags
+
+Do not require closing tags.
+<br>
+<hr>
+<img src="image.jpg" alt="Image">
+<input type="text">
+
+
+4. HTML Headings
+HTML provides six heading levels.
+- <h1> – Most important heading.
+- <h6> – Least important heading.
+
+
+5. Paragraph and Text Formatting
+<p>This is a paragraph.</p>
+
+<b>Bold Text</b>
+
+<strong>Important Text</strong>
+
+<i>Italic Text</i>
+
+<em>Emphasized Text</em>
+
+<u>Underlined Text</u>
+
+<mark>Highlighted Text</mark>
+
+<del>Deleted Text</del>
+
+<ins>Inserted Text</ins>
+
+<small>Small Text</small>
+
+H<sub>2</sub>O
+
+X<sup>2</sup>
+
+
+Important difference:
+- <b> makes text bold.
+- <strong> indicates important content.
+- <i> makes text italic.
+- <em> indicates emphasized content.
+
+
+6. HTML Lists
+HTML supports three main types of lists.
+
+A. Ordered List
+Displays items with numbers or letters.
+<ol>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ol>
+
+
+B. Unordered List
+Displays items with bullets.
+<ul>
+    <li>Java</li>
+    <li>Python</li>
+    <li>C++</li>
+</ul>
+
+
+C. Description List
+Used for terms and their descriptions.
+<dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language</dd>
+
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets</dd>
+</dl>
+
+
+
+7. HTML Links
+The <a> tag creates hyperlinks.
+<a href="https://www.google.com">
+    Visit Google
+</a>
+
+
+Open a link in a new tab:
+<a href="https://www.google.com" target="_blank">
+    Google
+</a>
+
+
+Important attributes:
+- href: Specifies the destination URL.
+- target="_blank": Opens link in a new tab.
+- title: Provides additional information.
+
+
+8. HTML Images
+The <img> tag is used to display images.
+<img src="photo.jpg"
+     alt="My Photo"
+     width="300"
+     height="200">
+
+
+Attributes:
+Attribute	Purpose
+src	Image location
+alt	Alternative text
+width	Image width
+height	Image height
+title	Additional information
+
+
+9. HTML Tables
+Tables display data in rows and columns.
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>Anuja</td>
+        <td>22</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>Rahul</td>
+        <td>23</td>
+    </tr>
+</table>
+
+
+Important table tags:
+- <table> – Creates table.
+- <tr> – Creates table row.
+- <th> – Creates heading cell.
+- <td> – Creates data cell.
+- <caption> – Adds table title.
+- <thead> – Groups header rows.
+- <tbody> – Groups body rows.
+- <tfoot> – Groups footer rows.
+Colspan and Rowspan
+Colspan: Combines multiple columns.
+<td colspan="2">Combined Columns</td>
+
+
+Rowspan: Combines multiple rows.
+<td rowspan="2">Combined Rows</td>
+
+
+10. HTML Forms
+Forms collect information from users.
+<form action="/submit" method="post">
+
+    <label>Name:</label>
+    <input type="text" name="username">
+
+    <br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email">
+
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password">
+
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+
+HTML Input Types
+Input type	Purpose
+text	Single-line text
+password	Password input
+email	Email address
+number	Numeric input
+radio	Select one option
+checkbox	Select multiple options
+date	Date selection
+file	Upload file
+submit	Submit form
+reset	Reset form
+tel	Telephone number
+url	Website URL
+search	Search field
+time	Time selection
+range	Slider input
+color	Color picker
+Radio Button
+<p>Select Gender:</p>
+
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+
+
+Checkbox
+<input type="checkbox" value="html"> HTML
+<input type="checkbox" value="css"> CSS
+<input type="checkbox" value="js"> JavaScript
+
+
+Dropdown List
+<select name="city">
+    <option value="pune">Pune</option>
+    <option value="mumbai">Mumbai</option>
+    <option value="kolhapur">Kolhapur</option>
+</select>
+
+
+Textarea
+<textarea rows="5" cols="30">
+Enter your message
+</textarea>
+
+
+11. HTML Form Attributes
+Attribute	Description
+action	Where form data is submitted
+method	GET or POST
+name	Name of input field
+value	Default or submitted value
+placeholder	Hint text
+required	Makes field mandatory
+readonly	Field cannot be edited
+disabled	Disables field
+maxlength	Maximum character limit
+minlength	Minimum character limit
+min	Minimum allowed value
+max	Maximum allowed value
+pattern	Validation pattern
+autocomplete	Enables/disables suggestions
+
+
+12. HTML Semantic Elements
+Semantic tags clearly describe the purpose of their content.
+<header> – Website Header
+
+<nav> – Navigation
+
+<main> – Main Content
+<section>
+
+<article>
+
+
+<aside>
+
+
+<footer> – Website Footer
+
+
+Important semantic tags:
+- <header> – Header section.
+- <nav> – Navigation links.
+- <main> – Main page content.
+- <section> – Content section.
+- <article> – Independent content.
+- <aside> – Sidebar content.
+- <footer> – Footer section.
+- <figure> – Image or illustration.
+- <figcaption> – Figure caption.
+
+
+13. HTML Multimedia
+Audio
+<audio controls>
+    <source src="song.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+</audio>
+
+
+Video
+<video width="400" controls>
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support video.
+</video>
+
+
+YouTube Video
+<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/VIDEO_ID"
+    allowfullscreen>
+</iframe>
+
+
+14. HTML Block and Inline Elements
+Block Elements	Inline Elements
+<div>	<span>
+<p>	<a>
+<h1>	<b>
+<section>	<i>
+<article>	<strong>
+<ul>	<img>
+Block elements:
+- Start on a new line.
+- Usually take available width.
+Inline elements:
+- Do not start on a new line.
+- Take only the required width.
+
+
+15. HTML Div and Span
+Div: Used to group block-level content.
+<div>
+    <h2>About Us</h2>
+    <p>Welcome to our website.</p>
+</div>
+
+
+Span: Used to group inline content.
+<p>
+    My favorite color is
+    <span style="color:red;">Red</span>
+</p>
+
+
+16. HTML Attributes
+Attributes provide additional information about HTML elements.
+<p id="intro" class="description" title="Introduction">
+    Welcome to HTML.
+</p>
+
+
+Common attributes:
+- id – Unique identifier.
+- class – Groups elements.
+- style – Inline CSS.
+- title – Additional information.
+- src – Resource location.
+- href – Link destination.
+- alt – Alternative text.
+
+
+
+17. HTML5 Features
+HTML5 introduced many important features:
+1. Semantic elements.
+2. Audio and video support.
+3. Canvas element.
+4. SVG graphics support.
+5. Improved form input types.
+6. Local storage support through Web Storage API.
+7. Geolocation API.
+8. Drag and drop support.
+9. Better accessibility and document structure.
+
+
+18. HTML Canvas and SVG
+Canvas: Used to draw graphics using JavaScript.
+<canvas id="myCanvas" width="300" height="150">
+</canvas>
+
+
+SVG: Used to create scalable vector graphics.
+<svg width="200" height="100">
+    <circle cx="50" cy="50" r="40" fill="blue"/>
+</svg>
+
+
+19. HTML Meta Tags
+Meta tags provide information about a webpage.
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Learn HTML basics">
+
+    <meta name="keywords"
+          content="HTML, CSS, Web Development">
+
+    <meta name="author"
+          content="Anuja">
+
+    <title>HTML Notes</title>
+</head>
+
+
+20. HTML Entities
+Entities display reserved characters and special symbols.
+Entity	Output
+&lt;	<
+&gt;	>
+&amp;	&
+&nbsp;	Non-breaking space
+&copy;	©
+&reg;	®
+&trade;	™
+&quot;	""""
